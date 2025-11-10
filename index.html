@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Poet's Launchpad - Where Words Take Flight</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">The Poet's Launchpad</a>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#poems">Poems</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#winners">Winners</a></li>
+                <li><a href="#publication">Publication</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1>Where Every Word Finds Its Wings</h1>
+                <p>Ignite your potential, share your craft, and join a vibrant community of writers.</p>
+                <a href="#events" class="cta-button">Discover Our Contests</a>
+            </div>
+        </section>
+
+        <section id="about" class="container reveal">
+            <div class="content-block">
+                <h2>About The Launchpad</h2>
+                <p class="section-subtitle">Cultivating creativity, celebrating voices, empowering writers.</p>
+                <p>The Poet's Launchpad is more than just a platform; it's a sanctuary for words. We believe in the transformative power of poetry and prose, offering a dynamic space for writers to hone their skills, engage in inspiring contests, and navigate the path to publication. Our community thrives on mutual encouragement and a shared passion for storytelling.</p>
+            </div>
+        </section>
+
+        <section id="poems" class="container reveal">
+            <h2>Your Words, Our Stage</h2>
+            <p class="section-subtitle">Feature your best work here. Tag us on Instagram to shine!</p>
+            <div class="text-content">
+                <p>This space is dedicated to the brilliant minds of our community – showcasing contest winners and exceptional submissions. Let your voice resonate. Share your passion on Instagram, tag The Poet's Launchpad, and enter our competitions for a chance to be featured!</p>
+            </div>
+            
+            <div class="poem-gallery">
+                <article class="poem-card">
+                    <h3>Whispers of the Dawn</h3>
+                    <p class="poem-author">by A. Poet</p>
+                    <p class="snippet">"First light paints the canvas of the sky in hues of rose and gold..."</p>
+                    <a href="#" class="read-more">Read More</a>
+                </article>
+                <article class="poem-card">
+                    <h3>Ink & Echoes</h3>
+                    <p class="poem-author">by B. Rhyme</p>
+                    <p class="snippet">"The silent symphony of thought, on pages soft and white..."</p>
+                    <a href="#" class="read-more">Read More</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="events" class="alt-section reveal">
+            <div class="container">
+                <h2>Upcoming Journeys</h2>
+                <ul class="event-list">
+                    <li>
+                        <h3>Poet of the Month: Live Submission</h3>
+                        <p>Share your voice directly through our Google Form for a chance to be crowned Poet of the Month!</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSekxz9PmvemD00y7VLvyLCdThlP27gpYe34mNikILIw2kFULg/viewform?usp=publish-editor" class="cta-button" target="_blank">Submit Your Poem</a>
+                    </li>
+                    <li>
+                        <h3>Versequest 2.0 - The Book Edition</h3>
+                        <p>Prepare for an epic literary adventure. Our next major contest is around the corner!</p>
+                        <span class="event-status">Details Coming Soon</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="winners" class="container reveal">
+            <h2>Champions of Verse</h2>
+            <div class="text-content">
+                <h3>Winners for Versequest 1.0 - Announcement Imminent!</h3>
+                <p>The judges are meticulously reviewing every submission. Keep an eye on this space and our social media for the grand reveal!</p>
+            </div>
+        </section>
+
+        <section id="publication" class="alt-section reveal">
+            <div class="container">
+                <h2>Our Growing Library</h2>
+                <div class="text-content">
+                    <h3>Coming Soon: A Collection of Voices</h3>
+                    <p>We're diligently curating our inaugural publication, a testament to the talent within The Poet's Launchpad. Expect an anthology that captivates and inspires.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Hosted by Preetpal Singh</p>
+        <p>&copy; 2025 The Poet's Launchpad. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Simple Intersection Observer for 'reveal' animation
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 }); // Trigger when 10% of the element is visible
+
+        revealElements.forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>
